@@ -1,6 +1,7 @@
-name=Game
-author=
+name=First Playdate Game
+author=Tony Bark
 description=
 bundleID=
-version=1.0.0
+version=0.1.103
 buildNumber=1
+bundleID=com.tonybark.firstpdg
