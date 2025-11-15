@@ -27,6 +27,8 @@ function Bullet:update()
             local collideObject = collision['other']
             if collideObject:isa(Enemy) then
                 collideObject:remove()
+                incrementScore()
+                setShakeAmount(5)
             end
         end
         self:remove()
