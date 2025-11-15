@@ -5,14 +5,14 @@ import "CoreLibs/sprites"
 import "CoreLibs/timer"
 
 import "player"
-import "enemy"
+import "enemySpawner"
 
 -- Localizing commonly used globals
 local pd <const> = playdate
 local gfx <const> = playdate.graphics
 
 Player(30, 120)
-Enemy(400, 120, 1)
+startSpawner()
 
 -- playdate.update function is required in every project!
 function pd.update()
